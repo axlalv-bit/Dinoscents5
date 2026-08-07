@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinoscents Saltillo | Sorteo de Perfumes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-[#0a0a0a] text-zinc-100 font-sans pb-24">
+
+    <!-- HEADER / NAVEGACIÓN -->
+    <header class="bg-[#121212] border-b border-zinc-800 sticky top-0 z-50 shadow-md">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-white text-zinc-950 font-bold px-3 py-2 rounded-xl text-xl shadow-lg">🦖</div>
+                <div>
+                    <h1 class="text-xl font-black tracking-wider text-white">DINOSCENTS</h1>
+                    <p class="text-xs text-zinc-400 uppercase tracking-widest font-semibold">Saltillo</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#sorteo" class="text-zinc-300 hover:text-white transition">Sorteo Activo</a>
+                <a href="#boletos-section" class="text-zinc-300 hover:text-white transition">Boletos</a>
+                <a href="#como-participar" class="text-zinc-300 hover:text-white transition">¿Quiénes somos?</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN: SORTEO PRINCIPAL -->
+    <section id="sorteo" class="py-12 px-4 max-w-6xl mx-auto">
+        <div class="bg-[#161616] border border-zinc-800 rounded-3xl p-6 md:p-10 shadow-2xl grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="relative group flex justify-center bg-[#0d0d0d] p-6 rounded-2xl border border-zinc-800/60 shadow-inner">
+                <span class="absolute top-4 left-4 bg-white text-zinc-950 font-black text-xs uppercase px-3 py-1 rounded-full shadow-md z-10">¡Sorteo Activo!</span>
+                <img
+                  src="https://i.imgur.com/hc8Fk2C_d.webp?maxwidth=760&fidelity=grand" alt="Perfume en Rifa Versace Eros y Dinoscents" class="rounded-xl max-h-80 object-cover shadow-lg border border-zinc-800">
+            </div>
+
+            <div>
+                <span class="text-zinc-300 font-bold text-sm tracking-widest uppercase bg-zinc-800 px-3 py-1 rounded-lg inline-block mb-3 border border-zinc-700">#1 EDICIÓN</span>
+                <h2 class="text-3xl md:text-4xl font-black mt-1 mb-4 text-white tracking-wide">Versace Eros EDP 100ml</h2>
+                <p class="text-zinc-300 text-sm mb-4 leading-relaxed">
+                    Participa en nuestra rifa oficial basada en el TRISCLASICO de la Loteria Nacional. Fragancia 100% original.
+                </p>
+                <p class="text-center text-zinc-300 font-bold mt-4 mb-4">¡Oliendo caro a bajo costo!</p>
+                <!-- BONO ESPECIAL -->
+                <div class="bg-zinc-900 border border-zinc-700 p-4 rounded-xl mb-6 shadow-md">
+                    <p class="font-bold text-sm text-white mb-1"><i class="fas fa-gift mr-1.5 text-zinc-400"></i> Bono Especial:</p>
+                    <p class="text-xs text-zinc-300 leading-relaxed">En la compra de 2 boletos o más, si resultas ganador te llevas adicionalmente un <strong>Nautica Voyage de 100 ml</strong>.</p>
+                </div>
+<!-- APARTADO DE FECHA DE RIFA Y FACEBOOK -->
+                <div class="bg-[#101010] border border-zinc-700 p-4 rounded-xl mb-6 shadow-md text-center">
+                    <p class="text-xs text-zinc-300 leading-relaxed mb-3">
+                        📅 La fecha de la rifa será anunciada mediante nuestra página de Facebook al alcanzar el <strong>70% de boletos vendidos</strong>.
+                    </p>
+                    <a href="https://www.facebook.com/share/18wbrosP44/?mibextid=wwXIfr" target="_blank" class="inline-flex items-center justify-center space-x-2 bg-zinc-800 hover:bg-zinc-700 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition border border-zinc-600 shadow">
+                        <i class="fab fa-facebook text-sm"></i>
+                        <span>Visita nuestra página de Facebook</span>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 mb-6">
+                    <div class="bg-[#101010] p-4 rounded-xl border border-zinc-800 shadow-sm">
+                        <span class="text-xs text-zinc-400 block font-medium">Costo por boleto</span>
+                        <span class="text-2xl font-black text-white">$35 MXN</span>
+                    </div>
+                    <div class="bg-[#101010] p-4 rounded-xl border border-zinc-800 shadow-sm">
+                        <span class="text-xs text-zinc-400 block font-medium">Disponibilidad</span>
+                        <span class="text-lg font-bold text-zinc-100">Del 00 al 99</span>
+                    </div>
+                </div>
+
+                <div>
+                    <button onclick="toggleBoletos()" class="w-full bg-white hover:bg-zinc-200 text-zinc-950 font-black py-4 px-6 rounded-xl text-center transition shadow-lg uppercase tracking-wider">
+                        <i class="fas fa-ticket-alt mr-2"></i> Elegir Mis Boletos
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE BOLETOS INTERACTIVA (00 - 99) -->
+    <section id="boletos-section" class="py-12 px-4 max-w-4xl mx-auto hidden">
+        <div class="bg-[#161616] border border-zinc-800 rounded-3xl p-6 md:p-8 shadow-2xl">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-6 gap-4">
+                <div>
+                    <h3 class="text-2xl font-black text-white">Selecciona tus números</h3>
+                    <p class="text-xs text-zinc-400 mt-1">Puedes elegir uno o varios boletos antes de apartar.</p>
+                </div>
+                <!-- Referencia de Colores -->
+                <div class="flex flex-wrap gap-3 text-xs bg-[#0d0d0d] p-3 rounded-xl border border-zinc-800">
+                    <div class="flex items-center space-x-1.5"><span class="w-3 h-3 bg-zinc-200 rounded-full inline-block shadow"></span><span class="text-zinc-300">Disponible</span></div>
+                    <div class="flex items-center space-x-1.5"><span class="w-3 h-3 bg-zinc-500 rounded-full inline-block shadow"></span><span class="text-zinc-300">Seleccionado</span></div>
+                    <div class="flex items-center space-x-1.5"><span class="w-3 h-3 bg-white rounded-full inline-block shadow"></span><span class="text-zinc-300">Pagado</span></div>
+                </div>
+            </div>
+
+            <!-- Cuadrícula de Boletos -->
+            <div id="grid-boletos" class="grid grid-cols-5 sm:grid-cols-10 gap-2.5 max-h-96 overflow-y-auto p-3 bg-[#0d0d0d] rounded-2xl border border-zinc-800 shadow-inner">
+                <!-- Se generan automáticamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- BARRA FLOTANTE DE COMPRA MÚLTIPLE -->
+    <div id="barra-carrito" class="fixed bottom-0 left-0 right-0 bg-[#121212]/95 border-t border-zinc-800 p-4 z-40 hidden backdrop-blur-md shadow-2xl transition-all">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="text-center sm:text-left">
+                <p class="text-xs text-zinc-400">Boletos seleccionados: <strong id="txt-cantidad" class="text-zinc-200 text-sm">0</strong></p>
+                <p class="text-sm font-bold text-white">Total a pagar: <strong id="txt-total" class="text-white text-lg">$0 MXN</strong></p>
+            </div>
+            <div class="flex gap-3 w-full sm:w-auto">
+                <button onclick="limpiarSeleccion()" class="bg-[#0a0a0a] hover:bg-zinc-800 text-zinc-300 font-semibold px-4 py-3 rounded-xl text-xs transition border border-zinc-800">Limpiar</button>
+                <a id="btn-whatsapp-mult" href="#" target="_blank" onclick="guardarSeleccionComoApartados()" class="flex-1 sm:flex-none bg-white hover:bg-zinc-200 text-zinc-950 font-black px-6 py-3 rounded-xl text-xs sm:text-sm uppercase tracking-wider transition flex items-center justify-center space-x-2 shadow-lg">
+                    <i class="fab fa-whatsapp text-base"></i> <span>Apartar por WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN: ¿QUIÉNES SOMOS? / ¿CÓMO FUNCIONA? -->
+    <section id="como-participar" class="py-16 bg-[#0d0d0d] border-t border-zinc-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-2xl md:text-3xl font-black mb-4 text-white">¿Quiénes somos?</h2>
+                <p class="text-zinc-300 text-base leading-relaxed">
+                    Somos una comunidad saltillense aficionada de los perfumes, dedicada a llevar fragancias de alta calidad a bajo precio de forma transparente y accesible para todos.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-[#161616] p-6 rounded-2xl border border-zinc-800 text-center shadow-lg">
+                    <div class="w-12 h-12 bg-zinc-800 text-white rounded-full flex items-center justify-center font-bold text-xl mx-auto mb-4 border border-zinc-700 shadow">1</div>
+                    <h3 class="font-bold text-lg mb-2 text-white">Elige tus números</h3>
+                    <p class="text-zinc-300 text-sm">Selecciona uno o todos los boletos que desees de la lista.</p>
+                </div>
+                <div class="bg-[#161616] p-6 rounded-2xl border border-zinc-800 text-center shadow-lg">
+                    <div class="w-12 h-12 bg-zinc-800 text-white rounded-full flex items-center justify-center font-bold text-xl mx-auto mb-4 border border-zinc-700 shadow">2</div>
+                    <h3 class="font-bold text-lg mb-2 text-white">Realiza tu pago</h3>
+                    <p class="text-zinc-300 text-sm">Manda tu lista al WhatsApp, realiza tu pago y envía tu comprobante.</p>
+                </div>
+                <div class="bg-[#161616] p-6 rounded-2xl border border-zinc-800 text-center shadow-lg">
+                    <div class="w-12 h-12 bg-zinc-800 text-white rounded-full flex items-center justify-center font-bold text-xl mx-auto mb-4 border border-zinc-700 shadow">3</div>
+                    <h3 class="font-bold text-lg mb-2 text-white">¡Listo para ganar!</h3>
+                    <p class="text-zinc-300 text-sm">Confirmaré tu pago y tus números cambiarán oficialmente en el sistema.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PANEL DE ADMINISTRACIÓN OCULTO -->
+    <button onclick="document.getElementById('admin-container').classList.toggle('hidden')" class="fixed bottom-2 left-2 w-6 h-6 opacity-0 z-50 cursor-default" title="Admin"></button>
+    
+    <div id="admin-container" class="hidden fixed bottom-10 left-10 py-8 bg-[#121212] border border-zinc-800 text-center px-4 z-50 rounded-2xl shadow-2xl max-w-sm w-full">
+        <div class="max-w-md mx-auto bg-[#161616] p-6 rounded-2xl border border-zinc-800 shadow-xl">
+            <h4 class="text-sm font-bold text-zinc-300 uppercase tracking-widest mb-2"><i class="fas fa-lock text-xs mr-1"></i> Panel de Administrador</h4>
+            <p class="text-xs text-zinc-400 mb-4">Ingresa tu contraseña para confirmar pagos de boletos.</p>
+            <div id="admin-login" class="flex gap-2">
+                <input type="password" id="admin-pass" placeholder="Contraseña" class="bg-[#0a0a0a] border border-zinc-700 text-white px-3 py-2 rounded-xl text-sm flex-1 outline-none focus:border-white">
+                <button onclick="verificarAdmin()" class="bg-zinc-800 hover:bg-zinc-700 text-white px-4 py-2 rounded-xl text-sm font-bold transition shadow">Entrar</button>
+            </div>
+            <div id="admin-controls" class="hidden mt-4 text-left">
+                <label class="text-xs text-zinc-300 block mb-1">Número de boleto a cambiar a PAGADO:</label>
+                <div class="flex gap-2">
+                    <input type="number" id="admin-num-pago" min="0" max="99" placeholder="Ej. 07" class="bg-[#0a0a0a] border border-zinc-700 text-white px-3 py-2 rounded-xl text-sm w-24 outline-none">
+                    <button onclick="marcarPagadoAdmin()" class="flex-1 bg-white hover:bg-zinc-200 text-zinc-950 text-xs font-black py-2 px-3 rounded-xl transition shadow">Marcar Pagado</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0a0a0a] border-t border-zinc-800 py-8 text-center text-xs text-zinc-400">
+        <p>© 2026 Dinoscents Saltillo. Todos los derechos reservados.</p>
+        <p class="mt-2">Sorteos entre amigos basados en la Lotería Nacional. Arriesga poco y gana mucho.</p>
+    </footer>
+
+    <!-- SCRIPT DE INTERACTIVIDAD -->
+    <script>
+        let boletosEstado = JSON.parse(localStorage.getItem('dinoscents_boletos')) || Array(100).fill(0);
+        let seleccionTemporarios = [];
+
+        function toggleBoletos() {
+            const seccion = document.getElementById('boletos-section');
+            seccion.classList.toggle('hidden');
+            if(!seccion.classList.contains('hidden')) {
+                seccion.scrollIntoView({ behavior: 'smooth' });
+                renderizarBoletos();
+            }
+        }
+
+        function renderizarBoletos() {
+            const grid = document.getElementById('grid-boletos');
+            grid.innerHTML = '';
+
+            for (let i = 0; i < 100; i++) {
+                let numStr = i < 10 ? '0' + i : '' + i;
+                let estado = boletosEstado[i];
+                
+                let btn = document.createElement('button');
+                btn.innerText = numStr;
+                btn.className = "py-2.5 rounded-lg text-sm font-black transition transform active:scale-95 shadow-sm";
+
+                if (estado === 0) {
+                    if (seleccionTemporarios.includes(numStr)) {
+                        btn.className += " bg-zinc-500 text-white ring-2 ring-white shadow-md";
+                    } else {
+                        btn.className += " bg-zinc-200 text-zinc-950 hover:bg-white shadow-sm";
+                    }
+                    btn.onclick = () => seleccionarBoleto(numStr);
+                } else if (estado === 1) {
+                    btn.className += " bg-zinc-600 text-zinc-300 opacity-90 cursor-not-allowed shadow-sm";
+                    btn.title = "Boleto Apartado";
+                } else if (estado === 2) {
+                    btn.className += " bg-white text-zinc-950 cursor-not-allowed opacity-95 shadow-md";
+                    btn.title = "Boleto Pagado";
+                }
+
+                grid.appendChild(btn);
+            }
+            actualizarBarraCarrito();
+        }
+
+        function seleccionarBoleto(num) {
+            let index = seleccionTemporarios.indexOf(num);
+            if (index > -1) {
+                seleccionTemporarios.splice(index, 1);
+            } else {
+                seleccionTemporarios.push(num);
+            }
+            renderizarBoletos();
+        }
+
+        function limpiarSeleccion() {
+            seleccionTemporarios = [];
+            renderizarBoletos();
+        }
+
+        function actualizarBarraCarrito() {
+            const barra = document.getElementById('barra-carrito');
+            const txtCantidad = document.getElementById('txt-cantidad');
+            const txtTotal = document.getElementById('txt-total');
+            const btnWhatsapp = document.getElementById('btn-whatsapp-mult');
+
+            let cantidad = seleccionTemporarios.length;
+
+            if (cantidad > 0) {
+                barra.classList.remove('hidden');
+                txtCantidad.innerText = cantidad;
+                txtTotal.innerText = `$${cantidad * 35} MXN`;
+
+                let numerosOrdenados = [...seleccionTemporarios].sort().join(', ');
+                let mensaje = encodeURIComponent(`Hola, Dinoscents 👋. Quiero apartar los siguientes boletos para la rifa de perfumes:\n\nNúmeros: *${numerosOrdenados}*\nTotal a pagar: *$${cantidad * 35} MXN*\n\n`);
+                btnWhatsapp.href = `https://wa.me/522205521660?text=${mensaje}`;
+            } else {
+                barra.classList.add('hidden');
+            }
+        }
+
+        function guardarSeleccionComoApartados() {
+            seleccionTemporarios.forEach(num => {
+                let idx = parseInt(num);
+                if (boletosEstado[idx] === 0) {
+                    boletosEstado[idx] = 1;
+                }
+            });
+            localStorage.setItem('dinoscents_boletos', JSON.stringify(boletosEstado));
+            seleccionTemporarios = [];
+        }
+
+        function verificarAdmin() {
+            let pass = document.getElementById('admin-pass').value;
+            if (pass === "dino123") {
+                document.getElementById('admin-login').classList.add('hidden');
+                document.getElementById('admin-controls').classList.remove('hidden');
+            } else {
+                alert("Contraseña incorrecta");
+            }
+        }
+
+        function marcarPagadoAdmin() {
+            let numInput = document.getElementById('admin-num-pago').value;
+            if (numInput === "" || numInput < 0 || numInput > 99) {
+                alert("Ingresa un número válido del 00 al 99");
+                return;
+            }
+            let index = parseInt(numInput);
+            boletosEstado[index] = 2; 
+            localStorage.setItem('dinoscents_boletos', JSON.stringify(boletosEstado));
+            renderizarBoletos();
+            alert(`¡Boleto ${numInput < 10 ? '0'+numInput : numInput} marcado como PAGADO exitosamente!`);
+            document.getElementById('admin-num-pago').value = '';
+        }
+    </script>
+</body>
+</html>
